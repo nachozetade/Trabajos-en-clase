@@ -1,0 +1,87 @@
+body{
+ font-family:cursive;
+ background-color: rgba(25, 109, 25, 0.719);
+}
+
+h1{
+ text-align: center;
+ background-color:  #22221531;
+ font-style:horrortype;
+ color: #babd03;
+ text-align: center;
+}
+
+button{
+ background-color: rgb(255, 255, 255);
+ color: rgba(255, 255, 255, 0.993);
+ width: 200px;
+ height: 40px;
+}
+
+div{
+ text-align: center;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+
+.VERDE{
+ margin-right:10px;
+ background-color: rgba(60, 255, 0, 0.685);
+ color: rgba(0, 68, 6, 0.993);
+ width: 200px;
+ height:60px;
+ font-family:cursive;
+ font-size: 20px
+}
+
+.ROJO{
+ background-color: rgba(255, 0, 0, 0.699);
+ color: rgba(77, 0, 0, 0.993);
+ margin-right:10px;
+ width: 200px;
+ height: 60px;
+ font-family:cursive;
+ font-size: 20px
+}
+
+.botones{
+ display:flex;
+ margin:25px;
+ margin-left:25px;
+ margin-right:25px;
+ flex-direction: row;
+ justify-self: center;
+}
+
+.salir {
+ background-color: rgba(255, 0, 0, 0.699);
+ color: rgba(77, 0, 0, 0.993);
+ width: 200px;
+ height: 60px;
+ font-family:cursive;
+ font-size: 20px
+}
+
+.Texto{
+ margin-top:-25px;
+ color: rgba(255, 0, 0, 0.712);
+}
+
+.info{
+ margin-top: 15px;
+ text-align: center;
+ color: black;
+ font-size: 20px;
+}
+
+h2{
+
+font-size: 25px;;
+}
+.PRECIO {
+    display: inline-block;
+    margin-left:5px;
+    color: rgba(255, 0, 0, 0.9);
+ 
+}
