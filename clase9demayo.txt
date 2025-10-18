@@ -1,0 +1,7 @@
+tp 3 - nicolas carini
+
+1 crear un archivo html
+2:Vincular el archivo  de js con el de html
+3:utilizamos el elemento script src  antes del cierre de la etiqueta body
+4:Ventana de alerta: es una ventana nativa del navegador que da un aviso,noticia,anuncio basico
+5:Ventana del promp: esta ventana se utiliza para que sean utilizados dentro de la applicacion

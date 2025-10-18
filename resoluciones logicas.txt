@@ -1,0 +1,24 @@
+actividades
+practico 1 -ejercicios
+
+practicos:
+
+tipos de datos java script
+concatension de datos
+operadores de javascript
+
+
+practico 3: vinculacion de html y ventanas en javascripts
+
+1- consola la consola sirve para un comunicacion directa con el sistema operativo.es una aplicacion que solo responde a  comandos,
+que debemos memorizar para su funcionamiento.
+
+-2 cls/clear limpia la consola para seguir trabajando.puedo usar las flechas direccionales para repetir comandos
+
+3-npm install...(nodemon,mongo,sql) me ayuda a instalar herramientas que necesito para el funcionamiento de mi aplicaccion
+npm: significa node package manager (administrador de paquetes de node)
+
+nodemon: este comando instala una aplicacion que mantiene viva la terminal para ejecutar continuamente javascript
+
+ctrl + c: corta la ejecucion de nodemon
+-{i
